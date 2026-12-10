@@ -63,6 +63,5 @@ Tide needs service workers, so it can't open sites in private windows.
 
 ## License
 
-GNU Affero General Public License v3.0 (see `LICENSE`). The engine's parts and their
-licenses are listed in `engine/README.md`. If you run a changed copy of Tide for
-other people, you must offer them its source code.
+MIT (see `LICENSE`). The engine's parts are other people's work and keep their own
+licenses, listed in `engine/README.md`; two of them are AGPL-3.0.
