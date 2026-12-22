@@ -10,3 +10,10 @@
   X-Content-Type-Options: nosniff
   Referrer-Policy: no-referrer
   Strict-Transport-Security: max-age=31536000
+
+# The engine and app.js have a version number in their address (V in app.js), so browsers
+# may keep them for a week without asking again. index.html is still checked every time.
+/engine/*
+  Cache-Control: public, max-age=604800
+/app.js
+  Cache-Control: public, max-age=604800
